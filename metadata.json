@@ -1,0 +1,6 @@
+{
+  "name": "NEON RUSH",
+  "description": "A futuristic HTML5 Canvas space survival arcade game. Pilot a glowing spaceship, dodge asteroids and enemy squadrons, fire plasma cannons, collect energy crystals, and unlock custom neon ship colors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
